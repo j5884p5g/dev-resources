@@ -1,5 +1,7 @@
 import { Resource } from 'types'
 
+// PWNHUNTER TRIGGER
+
 export const resources: Resource[] = [
     {
         name: 'PageGuard',
